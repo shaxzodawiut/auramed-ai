@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+  <title id="t">AuraMed AI</title>
+  <desc id="d">Touchless Interaction. Sterile Workflow. Intelligent Technology. A tracked hand next to a stack of image slices. Concept stage.</desc>
+  <rect width="1280" height="400" rx="16" fill="#102A43"/>
+
+  <!-- Identity -->
+  <text x="72" y="168" font-size="76" font-weight="700" letter-spacing="-2" fill="#FFFFFF">AuraMed <tspan fill="#36B7AE">AI</tspan></text>
+  <text x="76" y="222" font-size="25" fill="#F4F8FB">Touchless Interaction. Sterile Workflow.</text>
+  <text x="76" y="256" font-size="25" fill="#F4F8FB">Intelligent Technology.</text>
+  <text x="76" y="318" font-size="18" fill="#9FC4DA">Concept stage. Looking for a technical co-founder.</text>
+
+  <!-- Image slices -->
+  <g stroke="#2878A5" stroke-width="2" fill="#102A43">
+    <rect x="1068" y="92" width="150" height="150" rx="8" opacity="0.45"/>
+    <rect x="1050" y="118" width="150" height="150" rx="8" opacity="0.7"/>
+    <rect x="1032" y="144" width="150" height="150" rx="8"/>
+  </g>
+  <g fill="none" stroke="#9FC4DA" stroke-width="2">
+    <ellipse cx="1107" cy="219" rx="46" ry="58"/>
+    <ellipse cx="1107" cy="219" rx="38" ry="50"/>
+    <path d="M1107 169V200M1107 238V269"/>
+    <path d="M1103 204C1091 200 1089 214 1097 220C1090 226 1092 238 1101 234M1111 204C1123 200 1125 214 1117 220C1124 226 1122 238 1113 234"/>
+  </g>
+
+  <!-- Hand: 21 landmarks -->
+  <g transform="translate(-40 -18)">
+    <g fill="none" stroke="#36B7AE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M900 345 858 318 826 282 802 250 780 222"/>
+      <path d="M900 345 866 232 854 180 847 146 841 114"/>
+      <path d="M866 232 900 224 899 166 898 128 897 92"/>
+      <path d="M900 224 933 232 943 180 949 146 954 115"/>
+      <path d="M933 232 962 252 982 214 994 190 1005 167"/>
+      <path d="M900 345 962 252"/>
+    </g>
+    <g fill="#FFFFFF">
+      <circle cx="900" cy="345" r="8"/>
+      <circle cx="858" cy="318" r="6"/><circle cx="826" cy="282" r="6"/><circle cx="802" cy="250" r="6"/><circle cx="780" cy="222" r="6"/>
+      <circle cx="866" cy="232" r="6"/><circle cx="854" cy="180" r="6"/><circle cx="847" cy="146" r="6"/><circle cx="841" cy="114" r="6"/>
+      <circle cx="900" cy="224" r="6"/><circle cx="899" cy="166" r="6"/><circle cx="898" cy="128" r="6"/><circle cx="897" cy="92" r="6"/>
+      <circle cx="933" cy="232" r="6"/><circle cx="943" cy="180" r="6"/><circle cx="949" cy="146" r="6"/><circle cx="954" cy="115" r="6"/>
+      <circle cx="962" cy="252" r="6"/><circle cx="982" cy="214" r="6"/><circle cx="994" cy="190" r="6"/><circle cx="1005" cy="167" r="6"/>
+    </g>
+  </g>
+</svg>
